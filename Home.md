@@ -12,6 +12,7 @@ Las puntuaciones y las clasificaciones de felicidad utilizan datos de la Encuest
 * Postgresql 13 (Base de Datos)
 * Eclipse (Interfaz)
 * Wildfly 12 (Servidor Web)
+* Power Architect(Modelado de la base de datos)
 
 ## Licencia 
 
