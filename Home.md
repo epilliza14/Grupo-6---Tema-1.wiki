@@ -18,3 +18,7 @@ Las puntuaciones y las clasificaciones de felicidad utilizan datos de la Encuest
 FreeBSD Documentation License (#FreeBSDDL)
 Esta es una licencia de documentación libre y permisiva, sin copyleft, incompatible con la FDL de GNU.
 
+##Página de la información
+
+* https://www.kaggle.com/ajaypalsinghlo/world-happiness-report-2021 
+
