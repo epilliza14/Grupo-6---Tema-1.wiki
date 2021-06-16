@@ -15,5 +15,6 @@ Las puntuaciones y las clasificaciones de felicidad utilizan datos de la Encuest
 
 ## Licencia 
 
-No definimos licencia
+FreeBSD Documentation License (#FreeBSDDL)
+Esta es una licencia de documentación libre y permisiva, sin copyleft, incompatible con la FDL de GNU.
 
