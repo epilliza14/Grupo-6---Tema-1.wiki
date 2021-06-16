@@ -1,4 +1,4 @@
-# Bienvenidos a la Wiki del grupo 6
+# Grupo 6
 ## Erick Pilliza - Álvaro Jumbo - Xavier Rosillo - Stefano Espinoza
 ### Informe mundial sobre la felicidad 2021
 ![imagen felicidad](https://www.esan.edu.pe/conexion/actualidad/2019/09/24/1500x844_progreso_social.jpg)
