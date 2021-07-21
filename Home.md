@@ -13,6 +13,7 @@ Las puntuaciones y las clasificaciones de felicidad utilizan datos de la Encuest
 * Eclipse (Interfaz)
 * Wildfly 12 (Servidor Web)
 * Power Architect(Modelado de la base de datos)
+* Pentaho
 
 ## Licencia 
 
