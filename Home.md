@@ -1,5 +1,5 @@
 # Grupo 6
-## Erick Pilliza - Álvaro Jumbo - Xavier Rosillo - Stefano Espinoza
+## Erick Pilliza - Álvaro Jumbo - Xavier Rosillo - Stefano Espinosa
 ### Informe mundial sobre la felicidad 2021
 ![imagen felicidad](https://www.esan.edu.pe/conexion/actualidad/2019/09/24/1500x844_progreso_social.jpg)
 
@@ -24,7 +24,11 @@ Esta es una licencia de documentación libre y permisiva, sin copyleft, incompat
 
 [Fuente de Datos](https://www.kaggle.com/ajaypalsinghlo/world-happiness-report-2021)
 
+## Data Warehouse Utilizado 
+https://mega.nz/file/FiZRRSSB#KTi_UdoLj96X8r1-sss2GDkRWyFCxB7tKkdyOzDkqOs
 
+##Power Architect Utilizados 
+![](https://mega.nz/file/ZuJXiA7I#8sOv7aklwGp6F8KwWNGC1L5GUJHnx5l6NN8EKu_XwaU)
 
 
 
