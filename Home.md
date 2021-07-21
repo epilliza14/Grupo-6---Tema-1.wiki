@@ -27,8 +27,8 @@ Esta es una licencia de documentación libre y permisiva, sin copyleft, incompat
 ## Data Warehouse Utilizado 
 https://mega.nz/file/FiZRRSSB#KTi_UdoLj96X8r1-sss2GDkRWyFCxB7tKkdyOzDkqOs
 
-##Power Architect Utilizados 
-![](https://mega.nz/file/ZuJXiA7I#8sOv7aklwGp6F8KwWNGC1L5GUJHnx5l6NN8EKu_XwaU)
+## Power Architect Utilizados 
+![imagen architect](https://mega.nz/file/ZuJXiA7I#8sOv7aklwGp6F8KwWNGC1L5GUJHnx5l6NN8EKu_XwaU)
 
 
 
